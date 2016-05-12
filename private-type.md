@@ -1,6 +1,6 @@
 # private-type
 
-Enabling this rule will result in an error being generated if the value in `private` is not either a boolean.
+Enabling this rule will result in an error being generated if the value in `private` is not a boolean.
 
 ## Example .npmpackagejsonlintrc configuration
 
