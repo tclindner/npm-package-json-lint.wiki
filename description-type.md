@@ -1,0 +1,43 @@
+# description-type
+
+Enabling this rule will result in an error being generated if the value in `description` is not a string.
+
+## Example .npmpackagejsonlintrc configuration
+
+```json
+{
+  "description-type": true
+}
+```
+
+## Rule Details
+
+### *Incorrect* example(s)
+
+```json
+{
+  "description": 1
+}
+```
+
+```json
+{
+  "description": ["CLI app for linting package.json files."]
+}
+```
+
+```json
+{
+  "description": {
+    "summary": "CLI app for linting package.json files."
+  }
+}
+```
+
+### *Correct* example(s)
+
+```json
+{
+  "description": "CLI app for linting package.json files."
+}
+```
