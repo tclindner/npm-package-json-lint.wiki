@@ -1,6 +1,6 @@
 # dependencies-type
 
-Enabling this rule will result in an error being generated if the value in `dependencies ` is not an object.
+Enabling this rule will result in an error being generated if the value in `dependencies` is not an object.
 
 ## Example .npmpackagejsonlintrc configuration
 
