@@ -12,7 +12,7 @@ Enabling this rule will result in an error being generated if `name` is missing 
 
 ## Rule Details
 
-### *Incorrect* example
+### *Incorrect* example(s)
 
 ```json
 {
@@ -20,7 +20,7 @@ Enabling this rule will result in an error being generated if `name` is missing 
 }
 ```
 
-### *Correct* example
+### *Correct* example(s)
 
 ```json
 {
