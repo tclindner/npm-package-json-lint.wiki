@@ -1,5 +1,7 @@
 # npm-package-json-lint Rules
 
+[[Example .npmpackagejsonlintrc file]]
+
 ## Ensure node is required rules
 
 > Generates an error if node is missing from package.json file
