@@ -30,25 +30,25 @@
   "repository-type": true,
   "scripts-type": true,
   "version-type": true,
-  "author-valid-values: [
+  "author-valid-values": [
     "Thomas Lindner"
   ],
-  "private-valid-values: [
+  "private-valid-values": [
     false
   ],
-  "dependencies-invalid-dependencies: [
+  "dependencies-invalid-dependencies": [
     "gulping-npm-package-json-lint"
   ],
-  "dependencies-invalid-pre-release-dependencies: [
+  "dependencies-invalid-pre-release-dependencies": [
     "gulping-npm-package-json-lint"
   ],
-  "devDependencies-invalid-dependencies: [
+  "devDependencies-invalid-dependencies": [
     "gulping-npm-package-json-lint"
   ],
-  "devDependencies-invalid-pre-release-dependencies: [
+  "devDependencies-invalid-pre-release-dependencies": [
     "gulping-npm-package-json-lint"
   ],
-  "name-format: true,
-  "version-format: true
+  "name-format": true,
+  "version-format": true
 }
 ```
