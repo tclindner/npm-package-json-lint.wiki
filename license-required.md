@@ -12,7 +12,7 @@ Enabling this rule will result in an error being generated if `license` is missi
 
 ## Rule Details
 
-### *Incorrect* example
+### *Incorrect* example(s)
 
 ```json
 {
@@ -20,7 +20,7 @@ Enabling this rule will result in an error being generated if `license` is missi
 }
 ```
 
-### *Correct* example
+### *Correct* example(s)
 
 ```json
 {
