@@ -1,6 +1,6 @@
 # npm-package-json-lint rules
 
-Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. The easiest way to supply rules is via a [[npm-package-json-lint-rc]] file.
+Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. The easiest way to supply rules is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file.
 
 ## Ensure node is required rules
 
