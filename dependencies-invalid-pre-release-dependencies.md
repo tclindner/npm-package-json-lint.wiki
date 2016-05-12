@@ -29,7 +29,7 @@ Enabling this rule will result in an error being generated if one of the depende
 ```json
 {
   "dependencies": {
-    "gulp-npm-package-json-lint": "^^1.0.0"
+    "gulp-npm-package-json-lint": "^1.0.0"
   }
 }
 ```
