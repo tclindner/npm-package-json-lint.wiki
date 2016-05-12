@@ -1,4 +1,4 @@
-# npm-package-json-lint Rules
+# npm-package-json-lint rules
 
 Example [[npm-package-json-lint-rc]] file
 
