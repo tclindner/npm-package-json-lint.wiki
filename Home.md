@@ -1,6 +1,6 @@
 # npm-package-json-lint Rules
 
-[[Example .npmpackagejsonlintrc file]]
+Example [[npm-package-json-lint-rc]] file
 
 ## Ensure node is required rules
 
