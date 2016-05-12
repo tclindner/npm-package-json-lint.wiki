@@ -18,7 +18,7 @@ Enabling this rule will result in an error being generated if the value in `priv
 
 ```json
 {
-  "bin": true
+  "private": true
 }
 ```
 
@@ -26,7 +26,7 @@ Enabling this rule will result in an error being generated if the value in `priv
 
 ```json
 {
-  "bin": false
+  "private": false
 }
 ```
 
@@ -34,7 +34,7 @@ Enabling this rule will result in an error being generated if the value in `priv
 
 ```json
 {
-  "private-valid-values": [
+  "private": [
     false,
     true
   ]
@@ -51,12 +51,12 @@ N/A
 
 ```json
 {
-  "bin": false
+  "private": false
 }
 ```
 
 ```json
 {
-  "bin": true
+  "private": true
 }
 ```
