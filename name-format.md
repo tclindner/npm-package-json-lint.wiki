@@ -1,0 +1,29 @@
+# name-format
+
+Enabling this rule will result in an error being generated if `name` is not lowercase.
+
+## Example .npmpackagejsonlintrc configuration
+
+```json
+{
+  "name-format": true
+}
+```
+
+## Rule Details
+
+### *Incorrect* example(s)
+
+```json
+{
+  "name": "NPM-Package-JSON-Lint"
+}
+```
+
+### *Correct* example(s)
+
+```json
+{
+  "name": "npm-package-json-lint"
+}
+```
