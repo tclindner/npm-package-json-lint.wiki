@@ -16,7 +16,7 @@ Enabling this rule will result in an error being generated if the value in `engi
 
 ```json
 {
-  "engines": 4.2.0
+  "engines": 4.2
 }
 ```
 
