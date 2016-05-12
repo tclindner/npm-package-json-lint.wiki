@@ -12,7 +12,7 @@ Enabling this rule will result in an error being generated if `repository` is mi
 
 ## Rule Details
 
-### *Incorrect* example
+### *Incorrect* example(s)
 
 ```json
 {
@@ -20,7 +20,7 @@ Enabling this rule will result in an error being generated if `repository` is mi
 }
 ```
 
-### *Correct* example
+### *Correct* example(s)
 
 ```json
 {
