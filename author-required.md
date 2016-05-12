@@ -12,7 +12,7 @@ Enabling this rule will result in an error being generated if `author` is missin
 
 ## Rule Details
 
-### *Incorrect* example
+### *Incorrect* example(s)
 
 ```json
 {
@@ -20,7 +20,7 @@ Enabling this rule will result in an error being generated if `author` is missin
 }
 ```
 
-### *Correct* example
+### *Correct* example(s)
 
 ```json
 {
