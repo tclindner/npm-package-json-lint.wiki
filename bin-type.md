@@ -12,7 +12,7 @@ Enabling this rule will result in an error being generated if the value in `bin`
 
 ## Rule Details
 
-### *Incorrect* example
+### *Incorrect* example(s)
 
 ```json
 {
@@ -26,7 +26,7 @@ Enabling this rule will result in an error being generated if the value in `bin`
 }
 ```
 
-### *Correct* example
+### *Correct* example(s)
 
 ```json
 {
