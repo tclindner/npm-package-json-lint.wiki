@@ -1,4 +1,4 @@
-# devDependencies-invalid-dependencies
+# devDependencies-invalid-pre-release-dependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` has a is equal to one of the values in the array of invalid dependencies and it has a pre-release version specified.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "devDependencies-invalid-dependencies": [
+  "devDependencies-invalid-pre-release-dependencies": [
     "grunt-npm-package-json-lint"
   ]
 }
