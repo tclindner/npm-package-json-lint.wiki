@@ -1,0 +1,43 @@
+# dependencies-type
+
+Enabling this rule will result in an error being generated if the value in `dependencies ` is not an object.
+
+## Example .npmpackagejsonlintrc configuration
+
+```json
+{
+  "dependencies-type": true
+}
+```
+
+## Rule Details
+
+### *Incorrect* example(s)
+
+```json
+{
+  "dependencies": 1
+}
+```
+
+```json
+{
+  "dependencies": ["npm-package-json-lint"]
+}
+```
+
+```json
+{
+  "dependencies": "npm-package-json-lint"
+}
+```
+
+### *Correct* example(s)
+
+```json
+{
+  "dependencies": {
+    "npm-package-json-lint": "^0.3.0"
+  }
+}
+```
