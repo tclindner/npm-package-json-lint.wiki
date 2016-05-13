@@ -1,4 +1,4 @@
-# prefer-dependencies-caret-version
+# prefer-caret-version-dependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` is does not use a caret version range.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "prefer-dependencies-caret-version": true
+  "prefer-caret-version-dependencies": true
 }
 ```
 
