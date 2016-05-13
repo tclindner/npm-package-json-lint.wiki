@@ -62,10 +62,10 @@ Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lin
 * [[dependencies-invalid-pre-release-dependencies]]
 * [[devDependencies-invalid-dependencies]]
 * [[devDependencies-invalid-pre-release-dependencies]]
-* [[prefer-dependencies-caret-version]]
-* [[prefer-dependencies-tilde-version]]
-* [[prefer-devDependencies-caret-version]]
-* [[prefer-devDependencies-tilde-version]]
+* [[prefer-caret-version-dependencies]]
+* [[prefer-tilde-version-dependencies]]
+* [[prefer-caret-version-devDependencies]]
+* [[prefer-tilde-version-devDependencies]]
 
 
 ## Format rules
