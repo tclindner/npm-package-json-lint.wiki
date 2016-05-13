@@ -58,14 +58,18 @@ Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lin
 
 > Generates an error if dependencies fail to meet the rules requirements
 
-* [[dependencies-invalid-dependencies]]
-* [[dependencies-invalid-pre-release-dependencies]]
-* [[devDependencies-invalid-dependencies]]
-* [[devDependencies-invalid-pre-release-dependencies]]
-* [[prefer-caret-version-dependencies]]
-* [[prefer-tilde-version-dependencies]]
-* [[prefer-caret-version-devDependencies]]
-* [[prefer-tilde-version-devDependencies]]
+* dependencies
+  * [[dependencies-invalid-dependencies]]
+  * [[dependencies-invalid-pre-release-dependencies]]
+  * [[prefer-no-version-zero-dependencies]]
+  * [[prefer-caret-version-dependencies]]
+  * [[prefer-tilde-version-dependencies]]
+* devDependencies
+  * [[devDependencies-invalid-dependencies]]
+  * [[devDependencies-invalid-pre-release-dependencies]]
+  * [[prefer-no-version-zero-devDependencies]]
+  * [[prefer-caret-version-devDependencies]]
+  * [[prefer-tilde-version-devDependencies]]
 
 
 ## Format rules
