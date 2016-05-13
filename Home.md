@@ -70,3 +70,7 @@ Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lin
 
 * [[name-format]]
 * [[version-format]]
+* [[prefer-dependencies-caret-version]]
+* [[prefer-dependencies-tilde-version]]
+* [[prefer-devDependencies-caret-version]]
+* [[prefer-devDependencies-tilde-version]]
