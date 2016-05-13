@@ -1,0 +1,33 @@
+# prefer-no-version-zero-devDependencies
+
+Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` has a major version of 0.
+
+## Example .npmpackagejsonlintrc configuration
+
+```json
+{
+  "prefer-no-version-zero-dependencies": true
+}
+```
+
+## Rule Details
+
+### *Incorrect* example(s)
+
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "^0.3.0"
+  }
+}
+```
+
+### *Correct* example(s)
+
+```json
+{
+  "dependencies": {
+    "gulp-npm-package-json-lint": "^1.0.0"
+  }
+}
+```
