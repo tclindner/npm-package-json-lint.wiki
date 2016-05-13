@@ -1,4 +1,4 @@
-# prefer-dependencies-tilde-version
+# prefer-tilde-version-dependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` is does not use a tilde version range.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "prefer-dependencies-tilde-version": true
+  "prefer-tilde-version-dependencies": true
 }
 ```
 
