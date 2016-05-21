@@ -22,7 +22,9 @@ Enabling this rule will result in an error being generated if the value in `man`
 
 ```json
 {
-  "man": {"https://github.com/tclindner/npm-package-json-lint.git": true}
+  "man": {
+    "https://github.com/tclindner/npm-package-json-lint.git": true
+  }
 }
 ```
 
