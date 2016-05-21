@@ -2,7 +2,7 @@
 
 Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. The easiest way to supply rules is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. If no rules are supplied then the following [defaults](https://github.com/tclindner/npm-package-json-lint/blob/master/src/defaultConfig.js) will be used.
 
-## Ensure node is required rules
+## Require node rules
 
 > Generates an error if node is missing from package.json file
 
