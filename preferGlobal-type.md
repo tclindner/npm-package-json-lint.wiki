@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `pref
 
 ```json
 {
-  "preferGlobal-type": true
+  "preferGlobal-type": "error"
 }
 ```
 
@@ -47,3 +47,7 @@ Enabling this rule will result in an error being generated if the value in `pref
   "preferGlobal": true
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
