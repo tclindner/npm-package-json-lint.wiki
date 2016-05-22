@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `lice
 
 ```json
 {
-  "license-type": true
+  "license-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `lice
   "license": "MIT"
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
