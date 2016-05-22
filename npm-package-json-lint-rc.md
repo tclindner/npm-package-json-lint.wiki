@@ -1,54 +1,56 @@
 # Example .npmpackagejsonlintrc file
 
+> Note: this is valid for v1.x.x+. Please see [[migrating-from-v0-to-v1]]
+
 ```json
 {
-  "author-required": true,
-  "description-required": true,
-  "engines-required": true,
-  "license-required": true,
-  "name-required": true,
-  "repository-required": true,
-  "version-required": true,
-  "bugs-recommended": true,
-  "homepage-recommended": true,
-  "keywords-recommended": true,
-  "bin-type": true,
-  "config-type": true,
-  "description-type": true,
-  "devDependencies-type": true,
-  "directories-type": true,
-  "engines-type": true,
-  "files-type": true,
-  "homepage-type": true,
-  "keywords-type": true,
-  "license-type": true,
-  "main-type": true,
-  "man-type": true,
-  "name-type": true,
-  "preferGlobal-type": true,
-  "private-type": true,
-  "repository-type": true,
-  "scripts-type": true,
-  "version-type": true,
-  "author-valid-values": [
+  "require-author": 'error',
+  "require-description": 'error',
+  "require-engines": 'error',
+  "require-license": 'error',
+  "require-name": 'error',
+  "require-repository": 'error',
+  "require-version": 'error',
+  "require-bugs": 'error',
+  "require-homepage": 'error',
+  "require-keywords": 'error',
+  "bin-type": 'error',
+  "config-type": 'error',
+  "description-type": 'error',
+  "devDependencies-type": 'error',
+  "directories-type": 'error',
+  "engines-type": 'error',
+  "files-type": 'error',
+  "homepage-type": 'error',
+  "keywords-type": 'error',
+  "license-type": 'error',
+  "main-type": 'error',
+  "man-type": 'error',
+  "name-type": 'error',
+  "preferGlobal-type": 'error',
+  "private-type": 'error',
+  "repository-type": 'error',
+  "scripts-type": 'error',
+  "version-type": 'error',
+  "valid-values-author": ['error', [
     "Thomas Lindner"
-  ],
-  "private-valid-values": [
+  ]],
+  "valid-values-private": ['error', [
     false
-  ],
-  "dependencies-invalid-dependencies": [
+  ]],
+  "no-restricted-dependencies": ['error', [
     "gulping-npm-package-json-lint"
-  ],
-  "dependencies-invalid-pre-release-dependencies": [
+  ]],
+  "no-restricted-pre-release-dependencies": ['error', [
     "gulping-npm-package-json-lint"
-  ],
-  "devDependencies-invalid-dependencies": [
+  ]],
+  "no-restricted-invalid-devDependencies": ['error', [
     "gulping-npm-package-json-lint"
-  ],
-  "devDependencies-invalid-pre-release-dependencies": [
+  ]],
+  "no-restricted-pre-release-devDependencies": ['error', [
     "gulping-npm-package-json-lint"
-  ],
-  "name-format": true,
-  "version-format": true
+  ]],
+  "name-format": 'error',
+  "version-format": 'error'
 }
 ```
