@@ -1,4 +1,4 @@
-# private-valid-values
+# valid-values-author
 
 Enabling this rule will result in an error being generated if the value in `author` is not equal to one of the values in the array of valid values.
 
@@ -6,10 +6,10 @@ Enabling this rule will result in an error being generated if the value in `auth
 
 ```json
 {
-  "author-valid-values": [
+  "valid-values-author": ['error', [
     "Thomas",
     "Thomas Lindner"  
-  ]
+  ]]
 }
 ```
 
@@ -36,3 +36,8 @@ Enabling this rule will result in an error being generated if the value in `auth
   "author": "Thomas Lindner"
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
+* Renamed from author-required to require-author in version 1.0.0
