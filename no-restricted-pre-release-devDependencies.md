@@ -1,4 +1,4 @@
-# devDependencies-invalid-pre-release-dependencies
+# no-restricted-pre-release-devDependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` has a is equal to one of the values in the array of invalid dependencies and it has a pre-release version specified.
 
@@ -6,9 +6,9 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "devDependencies-invalid-pre-release-dependencies": [
+  "no-restricted-pre-release-devDependencies: ["error", [
     "grunt-npm-package-json-lint"
-  ]
+  ]]
 }
 ```
 
@@ -33,3 +33,8 @@ Enabling this rule will result in an error being generated if one of the depende
   }
 }
 ```
+
+## History
+
+* Renamed from devDependencies-invalid-pre-release-dependencies to no-restricted-pre-release-devDependencies in version 1.0.0
+* Introduced in version 0.1.0
