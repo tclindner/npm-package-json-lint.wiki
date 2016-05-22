@@ -36,5 +36,5 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ## History
 
-* Renamed from dependencies-invalid-dependencies to require-author in version 1.0.0
+* Renamed from dependencies-invalid-dependencies to no-restricted-dependencies in version 1.0.0
 * Introduced in version 0.1.0
