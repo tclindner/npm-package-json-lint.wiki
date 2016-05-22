@@ -39,5 +39,5 @@ Enabling this rule will result in an error being generated if the value in `auth
 
 ## History
 
-* Introduced in version 0.1.0
 * Renamed from author-required to require-author in version 1.0.0
+* Introduced in version 0.1.0
