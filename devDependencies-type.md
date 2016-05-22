@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `devD
 
 ```json
 {
-  "devDependencies-type": true
+  "devDependencies-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `devD
   }
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
