@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `desc
 
 ```json
 {
-  "description-type": true
+  "description-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `desc
   "description": "CLI app for linting package.json files."
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
