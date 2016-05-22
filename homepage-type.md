@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `home
 
 ```json
 {
-  "homepage-type": true
+  "homepage-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `home
   "homepage": "https://github.com/tclindner/npm-package-json-lint"
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
