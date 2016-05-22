@@ -32,6 +32,10 @@ Enabling this rule will result in an error being generated if one of the depende
 }
 ```
 
+## Related
+
+* [[prefer-caret-version-devDependencies]]
+
 ## History
 
 * Introduced in version 0.4.0
