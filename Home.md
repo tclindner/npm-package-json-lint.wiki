@@ -6,6 +6,14 @@ Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lin
 
 Please see [[migrating-from-v0-to-v1]]
 
+## Configuring rules
+npm-package-json-lint rules can either be run as an `error` or a `warning`.
+
+* "warning" - run the rule as a warning
+* "error" - run the rule as an error
+
+Ex: `"require-author": "error
+
 ## Require node rules
 
 > Generates an error if node is missing from package.json file
