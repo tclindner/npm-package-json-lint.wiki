@@ -1,4 +1,4 @@
-# repository-required
+# require-repository
 
 Enabling this rule will result in an error being generated if `repository` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `repository` is mi
 
 ```json
 {
-  "repository-required": true
+  "require-repository": true
 }
 ```
 
@@ -30,3 +30,8 @@ Enabling this rule will result in an error being generated if `repository` is mi
   }
 }
 ```
+
+## History
+
+* Renamed from repository-required to require-repository in version 1.0.0
+* Introduced in version 0.1.0
