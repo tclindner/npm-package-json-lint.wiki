@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "prefer-no-version-zero-dependencies": true
+  "prefer-no-version-zero-dependencies": "error"
 }
 ```
 
@@ -31,3 +31,7 @@ Enabling this rule will result in an error being generated if one of the depende
   }
 }
 ```
+
+## History
+
+* Introduced in version 0.4.0
