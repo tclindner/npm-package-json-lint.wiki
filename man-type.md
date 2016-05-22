@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `man`
 
 ```json
 {
-  "man-type": true
+  "man-type": "error"
 }
 ```
 
@@ -44,3 +44,7 @@ Enabling this rule will result in an error being generated if the value in `man`
   ]
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
