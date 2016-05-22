@@ -1,4 +1,4 @@
-# private-valid-values
+# valid-values-private
 
 Enabling this rule will result in an error being generated if the value in `private` is not equal to one of the values in the array of valid values.
 
@@ -6,9 +6,9 @@ Enabling this rule will result in an error being generated if the value in `priv
 
 ```json
 {
-  "private-valid-values": [
+  "valid-values-private: ["error", [
     false  
-  ]
+  ]]
 }
 ```
 
@@ -60,3 +60,8 @@ N/A
   "private": true
 }
 ```
+
+## History
+
+* Renamed from private-valid-values to valid-values-private in version 1.0.0
+* Introduced in version 0.1.0
