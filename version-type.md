@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `vers
 
 ```json
 {
-  "version-type": true
+  "version-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `vers
   "version": "1.0.0"
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
