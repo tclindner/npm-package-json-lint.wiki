@@ -38,3 +38,7 @@ Enabling this rule will result in an error being generated if `version` is not a
 
 * [semver](http://semver.org/)
 * [node-semver](https://github.com/npm/node-semver)
+
+## History
+
+* Introduced in version 1.0.0
