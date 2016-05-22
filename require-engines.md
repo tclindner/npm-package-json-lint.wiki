@@ -1,4 +1,4 @@
-# engines-required
+# require-engines
 
 Enabling this rule will result in an error being generated if `engines` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `engines` is missi
 
 ```json
 {
-  "engines-required": true
+  "require-engines": true
 }
 ```
 
@@ -30,3 +30,8 @@ Enabling this rule will result in an error being generated if `engines` is missi
   }
 }
 ```
+
+## History
+
+* Renamed from engines-required to require-engines in version 1.0.0
+* Introduced in version 0.1.0
