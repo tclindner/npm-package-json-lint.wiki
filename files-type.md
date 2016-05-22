@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `file
 
 ```json
 {
-  "files-type": true
+  "files-type": "error"
 }
 ```
 
@@ -42,3 +42,7 @@ Enabling this rule will result in an error being generated if the value in `file
   "files": ["src", "tests"]
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
