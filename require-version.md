@@ -1,4 +1,4 @@
-# version-required
+# require-version
 
 Enabling this rule will result in an error being generated if `version` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `version` is missi
 
 ```json
 {
-  "version-required": true
+  "require-version": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in an error being generated if `version` is missi
   "version": "1.0.0"
 }
 ```
+
+## History
+
+* Renamed from version-required to require-version in version 1.0.0
+* Introduced in version 0.1.0
