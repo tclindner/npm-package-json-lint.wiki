@@ -1,4 +1,4 @@
-# license-required
+# require-license
 
 Enabling this rule will result in an error being generated if `license` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `license` is missi
 
 ```json
 {
-  "license-required": true
+  "required-license": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in an error being generated if `license` is missi
   "license": "MIT"
 }
 ```
+
+## History
+
+* Renamed from license-required to require-license in version 1.0.0
+* Introduced in version 0.1.0
