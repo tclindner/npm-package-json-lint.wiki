@@ -1,4 +1,4 @@
-# keywords-recommended
+# require-keywords
 
 Enabling this rule will result in a warning being generated if `keywords` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in a warning being generated if `keywords` is mis
 
 ```json
 {
-  "keywords-recommended": true
+  "require-keywords": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in a warning being generated if `keywords` is mis
   "keywords": ["linter", "package"]
 }
 ```
+
+## History
+
+* Renamed from keywords-recommended to require-keywords in version 1.0.0
+* Introduced in version 0.1.0
