@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `engi
 
 ```json
 {
-  "engines-type": true
+  "engines-type": "error"
 }
 ```
 
@@ -42,3 +42,7 @@ Enabling this rule will result in an error being generated if the value in `engi
   }
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
