@@ -1,4 +1,4 @@
-# homepage-recommended
+# require-homepage
 
 Enabling this rule will result in a warning being generated if `homepage` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in a warning being generated if `homepage` is mis
 
 ```json
 {
-  "homepage-recommended": true
+  "require-homepage": "error"
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in a warning being generated if `homepage` is mis
   "homepage": "https://github.com/tclindner/npm-package-json-lint"
 }
 ```
+
+## History
+
+* Renamed from homepage-recommended to require-homepage in version 1.0.0
+* Introduced in version 0.1.0
