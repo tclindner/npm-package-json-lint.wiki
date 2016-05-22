@@ -27,3 +27,7 @@ Enabling this rule will result in an error being generated if `name` is not lowe
   "name": "npm-package-json-lint"
 }
 ```
+
+## History
+
+* Introduced in version 1.0.0
