@@ -1,4 +1,4 @@
-# bugs-recommended
+# require-bugs
 
 Enabling this rule will result in a warning being generated if `bugs` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in a warning being generated if `bugs` is missing
 
 ```json
 {
-  "bugs-recommended": true
+  "bugs-recommended": "error"
 }
 ```
 
@@ -29,3 +29,8 @@ Enabling this rule will result in a warning being generated if `bugs` is missing
   }
 }
 ```
+
+## History
+
+* Renamed from bugs-recommended to require-bugs in version 1.0.0
+* Introduced in version 0.1.0
