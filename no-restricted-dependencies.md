@@ -1,4 +1,4 @@
-# dependencies-invalid-dependencies
+# no-restricted-dependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` is equal to one of the values in the array of invalid dependencies.
 
@@ -6,9 +6,9 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "dependencies-invalid-dependencies": [
+  "no-restricted-dependencies": ["error", [
     "grunt-npm-package-json-lint"
-  ]
+  ]]
 }
 ```
 
@@ -33,3 +33,8 @@ Enabling this rule will result in an error being generated if one of the depende
   }
 }
 ```
+
+## History
+
+* Renamed from dependencies-invalid-dependencies to require-author in version 1.0.0
+* Introduced in version 0.1.0
