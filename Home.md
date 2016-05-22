@@ -21,14 +21,31 @@ Ex: `"require-author": "error
 * [[require-author]]
 * [[require-bin]]
 * [[require-bugs]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
-* [[require-]]
+* [[require-bundledDependencies]]
+* [[require-config]]
+* [[require-contributors]]
+* [[require-cpu]]
+* [[require-dependencies]]
+* [[require-description]]
+* [[require-devDependencies]]
+* [[require-directories]]
+* [[require-engines]]
+* [[require-files]]
+* [[require-homepage]]
+* [[require-keywords]]
+* [[require-license]]
+* [[require-main]]
+* [[require-man]]
+* [[require-name]]
+* [[require-optionalDependencies]]
+* [[require-os]]
+* [[require-peerDependencies]]
+* [[require-preferGlobal]]
+* [[require-private]]
+* [[require-publishConfig]]
+* [[require-repository]]
+* [[require-scripts]]
+* [[require-version]]
 
 ## Type rules
 
@@ -36,6 +53,8 @@ Ex: `"require-author": "error
 
 * [[bin-type]]
 * [[config-type]]
+* [[cpu-type]]
+* [[dependencies-type]]
 * [[description-type]]
 * [[devDependencies-type]]
 * [[directories-type]]
@@ -47,6 +66,9 @@ Ex: `"require-author": "error
 * [[main-type]]
 * [[man-type]]
 * [[name-type]]
+* [[optionalDependencies-type]]
+* [[os-type]]
+* [[peerDependencies-type]]
 * [[preferGlobal-type]]
 * [[private-type]]
 * [[repository-type]]
@@ -58,8 +80,8 @@ Ex: `"require-author": "error
 
 > Generates an error if node's value doesn't match one of the values in the supplied array
 
-* [[author-valid-values]]
-* [[private-valid-values]]
+* [[valid-values-author]]
+* [[valid-values-private]]
 
 
 ## Dependency rules
@@ -67,14 +89,14 @@ Ex: `"require-author": "error
 > Generates an error if dependencies fail to meet the rules requirements
 
 * dependencies
-  * [[dependencies-invalid-dependencies]]
-  * [[dependencies-invalid-pre-release-dependencies]]
+  * [[no-restricted-dependencies]]
+  * [[no-restricted-pre-release-dependencies]]
   * [[prefer-no-version-zero-dependencies]]
   * [[prefer-caret-version-dependencies]]
   * [[prefer-tilde-version-dependencies]]
 * devDependencies
-  * [[devDependencies-invalid-dependencies]]
-  * [[devDependencies-invalid-pre-release-dependencies]]
+  * [[no-restricted-devDependencies]]
+  * [[no-restricted-pre-release-devDependencies]]
   * [[prefer-no-version-zero-devDependencies]]
   * [[prefer-caret-version-devDependencies]]
   * [[prefer-tilde-version-devDependencies]]
