@@ -1,4 +1,4 @@
-# description-required
+# require-description
 
 Enabling this rule will result in an error being generated if `description` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `description` is m
 
 ```json
 {
-  "description-required": true
+  "require-description": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in an error being generated if `description` is m
   "description": "CLI app for linting package.json files."
 }
 ```
+
+## History
+
+* Renamed from description-required to require-description in version 1.0.0
+* Introduced in version 0.1.0
