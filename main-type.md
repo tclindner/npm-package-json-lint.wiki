@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `main
 
 ```json
 {
-  "main-type": true
+  "main-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `main
   "main": "src/NpmPackageJsonLint.js"
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
