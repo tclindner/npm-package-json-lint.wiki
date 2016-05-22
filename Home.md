@@ -18,21 +18,17 @@ Ex: `"require-author": "error
 
 > Generates an error if node is missing from package.json file
 
-* [[author-required]]
-* [[description-required]]
-* [[engines-required]]
-* [[license-required]]
-* [[name-required]]
-* [[repository-required]]
-* [[version-required]]
-
-## Recommend node rules
-
-> Generates a warning if node is missing from package.json file
-
-* [[bugs-recommended]]
-* [[homepage-recommended]]
-* [[keywords-recommended]]
+* [[require-author]]
+* [[require-bin]]
+* [[require-bugs]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
+* [[require-]]
 
 ## Type rules
 
