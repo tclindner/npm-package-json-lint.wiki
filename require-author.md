@@ -1,4 +1,4 @@
-# author-required
+# require-author
 
 Enabling this rule will result in an error being generated if `author` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `author` is missin
 
 ```json
 {
-  "author-required": true
+  "require-author": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in an error being generated if `author` is missin
   "author": "Thomas Lindner"
 }
 ```
+
+## History
+
+* Renamed from author-required to require-author in version 1.0.0
+* Introduced in version 0.1.0
