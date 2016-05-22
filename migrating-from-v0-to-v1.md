@@ -19,4 +19,4 @@ The following rules have been renamed.
 * `devDependencies-invalid-dependencies` is now [[no-restricted-devDependencies]]
 * `devDependencies-invalid-pre-release-dependencies` is now [[no-restricted-pre-release-devDependencies]]
 
-Please see the release notes for additional changes introduced in v1.0.0. 
+Please see the [release notes](https://github.com/tclindner/npm-package-json-lint/releases/tag/v1.0.0) for additional changes introduced in v1.0.0. 
