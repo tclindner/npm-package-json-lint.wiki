@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if the value in `conf
 
 ```json
 {
-  "config-type": true
+  "config-type": "error"
 }
 ```
 
@@ -41,3 +41,7 @@ Enabling this rule will result in an error being generated if the value in `conf
   }
 }
 ```
+
+## History
+
+* Introduced in version 0.1.0
