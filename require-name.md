@@ -1,4 +1,4 @@
-# name-required
+# require-name
 
 Enabling this rule will result in an error being generated if `name` is missing from the package.json file.
 
@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `name` is missing 
 
 ```json
 {
-  "name-required": true
+  "require-name": true
 }
 ```
 
@@ -27,3 +27,8 @@ Enabling this rule will result in an error being generated if `name` is missing 
   "name": "npm-package-json-lint"
 }
 ```
+
+## History
+
+* Renamed from name-required to require-name in version 1.0.0
+* Introduced in version 0.1.0
