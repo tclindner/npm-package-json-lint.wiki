@@ -25,7 +25,7 @@ Enabling this rule will result in an error being generated if `optionalDependenc
 ```json
 {
   "optionalDependencies": {
-    "npm-package-json-lint: "^1.0.0"
+    "npm-package-json-lint": "^1.0.0"
   }
 }
 ```
