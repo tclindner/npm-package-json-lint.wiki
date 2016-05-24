@@ -1,6 +1,6 @@
 # no-restricted-devDependencies
 
-Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` is equal to one of the values in the array of invalid dependencies.
+Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` is equal to one of the values in the array of restricted dependencies.
 
 ## Example .npmpackagejsonlintrc configuration
 
