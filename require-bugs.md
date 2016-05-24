@@ -6,7 +6,7 @@ Enabling this rule will result in a warning being generated if `bugs` is missing
 
 ```json
 {
-  "bugs-recommended": "error"
+  "require-bugs": "error"
 }
 ```
 
