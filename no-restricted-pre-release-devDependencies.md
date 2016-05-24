@@ -1,6 +1,6 @@
 # no-restricted-pre-release-devDependencies
 
-Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` has a is equal to one of the values in the array of invalid dependencies and it has a pre-release version specified.
+Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` has a is equal to one of the values in the array of restricted dependencies and it has a pre-release version specified.
 
 ## Example .npmpackagejsonlintrc configuration
 
