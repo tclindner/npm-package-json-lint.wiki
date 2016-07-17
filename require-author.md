@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `author` is missin
 
 ```json
 {
-  "require-author": true
+  "require-author": "error"
 }
 ```
 
