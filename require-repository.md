@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `repository` is mi
 
 ```json
 {
-  "require-repository": true
+  "require-repository": "error"
 }
 ```
 
