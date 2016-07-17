@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `name` is not lowe
 
 ```json
 {
-  "name-format": true
+  "name-format": "error"
 }
 ```
 
