@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `version` is not a
 
 ```json
 {
-  "version-format": true
+  "version-format": "error"
 }
 ```
 
