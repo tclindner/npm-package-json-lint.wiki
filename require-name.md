@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `name` is missing 
 
 ```json
 {
-  "require-name": true
+  "require-name": "error"
 }
 ```
 
