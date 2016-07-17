@@ -6,7 +6,7 @@ Enabling this rule will result in an error being generated if `engines` is missi
 
 ```json
 {
-  "require-engines": true
+  "require-engines": "error"
 }
 ```
 
