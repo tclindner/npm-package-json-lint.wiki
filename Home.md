@@ -12,7 +12,7 @@ npm-package-json-lint rules can either be run as an `error` or a `warning`.
 * "warning" - run the rule as a warning
 * "error" - run the rule as an error
 
-Ex: `"require-author": "error
+Ex: `"require-author": "error"`
 
 ## Require node rules
 
