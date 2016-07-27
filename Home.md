@@ -114,4 +114,4 @@ Ex: `"require-author": "error"`
 
 > Generates an error if the node is present
 
-** [[prefer-no-engineStrict]]
+* [[prefer-no-engineStrict]]
