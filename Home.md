@@ -108,3 +108,10 @@ Ex: `"require-author": "error"`
 
 * [[name-format]]
 * [[version-format]]
+
+
+## Deprecated node rules
+
+> Generates an error if the node is present
+
+** [[prefer-no-engineStrict]]
