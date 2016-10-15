@@ -82,7 +82,7 @@ Ex: `"require-author": "error"`
 
 * [[valid-values-author]]
 * [[valid-values-private]]
-
+* [[valid-values-license]]
 
 ## Dependency rules
 
