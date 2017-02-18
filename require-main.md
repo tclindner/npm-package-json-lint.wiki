@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `main` is missing 
 
 ```json
 {
-  "require-main": "error"
+  "rules": {
+    "require-main": "error"
+  }
 }
 ```
 
