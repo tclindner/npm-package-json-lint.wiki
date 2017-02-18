@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `config` is missin
 
 ```json
 {
-  "require-config": "error"
+  "rules": {
+    "require-config": "error"
+  }
 }
 ```
 
