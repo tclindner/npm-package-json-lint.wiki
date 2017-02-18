@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `os` 
 
 ```json
 {
-  "os-type": "error"
+  "rules": {
+    "os-type": "error"
+  }
 }
 ```
 
