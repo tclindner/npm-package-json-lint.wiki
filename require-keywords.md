@@ -6,7 +6,9 @@ Enabling this rule will result in a warning being generated if `keywords` is mis
 
 ```json
 {
-  "require-keywords": "error"
+  "rules": {
+    "require-keywords": "error"
+  }
 }
 ```
 
