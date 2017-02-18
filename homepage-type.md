@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `home
 
 ```json
 {
-  "homepage-type": "error"
+  "rules": {
+    "homepage-type": "error"
+  }
 }
 ```
 
