@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `vers
 
 ```json
 {
-  "version-type": "error"
+  "rules": {
+    "version-type": "error"
+  }
 }
 ```
 
