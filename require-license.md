@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `license` is missi
 
 ```json
 {
-  "required-license": "error"
+  "rules": {
+    "required-license": "error"
+  }
 }
 ```
 
