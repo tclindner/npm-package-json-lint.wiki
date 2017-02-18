@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `contributors` is 
 
 ```json
 {
-  "require-contributors": "error"
+  "rules": {
+    "require-contributors": "error"
+  }
 }
 ```
 
