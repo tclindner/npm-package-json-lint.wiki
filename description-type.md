@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `desc
 
 ```json
 {
-  "description-type": "error"
+  "rules": {
+    "description-type": "error"
+  }
 }
 ```
 
