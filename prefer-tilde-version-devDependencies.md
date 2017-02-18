@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "prefer-tilde-version-devDependencies": "error"
+  "rules": {
+    "prefer-tilde-version-devDependencies": "error"
+  }
 }
 ```
 
