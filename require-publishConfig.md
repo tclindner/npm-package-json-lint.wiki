@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `publishConfig` is
 
 ```json
 {
-  "require-publishConfig": "error"
+  "rules": {
+    "require-publishConfig": "error"
+  }
 }
 ```
 
