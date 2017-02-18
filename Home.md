@@ -41,7 +41,7 @@ const config = {
 module.exports = config;
 ```
 
-For a complete example, please see [https://github.com/tclindner/npm-package-json-lint-config-default](npm-package-json-lint-config-default)
+For a complete example, please see [npm-package-json-lint-config-default](https://github.com/tclindner/npm-package-json-lint-config-default)
 
 #### How to publish a shared config module
 Follow these instructions for [publishing to npm](https://docs.npmjs.com/getting-started/publishing-npm-packages).  Please add the following keywords for discoverability, `npm-package-json-lint`, `npm-package-json-lintconfig`, and `npm-package-json-lint-config`. 
