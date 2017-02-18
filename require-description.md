@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `description` is m
 
 ```json
 {
-  "require-description": "error"
+  "rules": {
+    "require-description": "error"
+  }
 }
 ```
 
