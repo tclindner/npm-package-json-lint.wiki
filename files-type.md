@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `file
 
 ```json
 {
-  "files-type": "error"
+  "rules": {
+    "files-type": "error"
+  }
 }
 ```
 
