@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `repo
 
 ```json
 {
-  "repository-type": "error"
+  "rules": {
+    "repository-type": "error"
+  }
 }
 ```
 
