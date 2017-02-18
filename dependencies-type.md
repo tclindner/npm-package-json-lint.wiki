@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `depe
 
 ```json
 {
-  "dependencies-type": "error"
+  "rules": {
+    "dependencies-type": "error"
+  }
 }
 ```
 
