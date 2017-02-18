@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `engineStrict` is 
 
 ```json
 {
-  "prefer-no-engineStrict": "error"
+  "rules": {
+    "prefer-no-engineStrict": "error"
+  }
 }
 ```
 
