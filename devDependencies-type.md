@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `devD
 
 ```json
 {
-  "devDependencies-type": "error"
+  "rules": {
+    "devDependencies-type": "error"
+  }
 }
 ```
 
