@@ -6,9 +6,11 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "no-restricted-pre-release-devDependencies": ["error", [
-    "grunt-npm-package-json-lint"
-  ]]
+  "rules": {
+    "no-restricted-pre-release-devDependencies": ["error", [
+      "grunt-npm-package-json-lint"
+    ]]
+  }
 }
 ```
 
