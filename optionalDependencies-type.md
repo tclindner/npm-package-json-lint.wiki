@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `opti
 
 ```json
 {
-  "optionalDependencies-type": "error"
+  "rules": {
+    "optionalDependencies-type": "error"
+  }
 }
 ```
 
