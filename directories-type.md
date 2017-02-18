@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `dire
 
 ```json
 {
-  "directories-type": "error"
+  "rules": {
+    "directories-type": "error"
+  }
 }
 ```
 
