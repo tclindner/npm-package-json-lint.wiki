@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `conf
 
 ```json
 {
-  "config-type": "error"
+  "rules": {
+    "config-type": "error"
+  }
 }
 ```
 
