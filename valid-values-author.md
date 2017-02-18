@@ -6,10 +6,12 @@ Enabling this rule will result in an error being generated if the value in `auth
 
 ```json
 {
-  "valid-values-author": ["error", [
-    "Thomas",
-    "Thomas Lindner"  
-  ]]
+  "rules": {
+    "valid-values-author": ["error", [
+      "Thomas",
+      "Thomas Lindner"  
+    ]]
+  }
 }
 ```
 
