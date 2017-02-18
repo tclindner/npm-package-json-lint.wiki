@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `scri
 
 ```json
 {
-  "scripts-type": "error"
+  "rules": {
+    "scripts-type": "error"
+  }
 }
 ```
 
