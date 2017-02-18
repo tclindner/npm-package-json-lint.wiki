@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `version` is missi
 
 ```json
 {
-  "require-version": "error"
+  "rules": {
+    "require-version": "error"
+  }
 }
 ```
 
