@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `bundledDependenci
 
 ```json
 {
-  "require-bundledDependencies": "error"
+  "rules": {
+    "require-bundledDependencies": "error"
+  }
 }
 ```
 
