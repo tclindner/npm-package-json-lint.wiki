@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `directories` is m
 
 ```json
 {
-  "require-directories": "error"
+  "rules": {
+    "require-directories": "error"
+  }
 }
 ```
 
