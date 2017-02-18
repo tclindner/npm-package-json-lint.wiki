@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `cpu` is missing f
 
 ```json
 {
-  "require-cpu": "error"
+  "rules": {
+    "require-cpu": "error"
+  }
 }
 ```
 
