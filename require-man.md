@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `man` is missing f
 
 ```json
 {
-  "require-man": "error"
+  "rules": {
+    "require-man": "error"
+  }
 }
 ```
 
