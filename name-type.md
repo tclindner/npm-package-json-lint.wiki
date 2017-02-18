@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `name
 
 ```json
 {
-  "name-type": "error"
+  "rules": {
+    "name-type": "error"
+  }
 }
 ```
 
