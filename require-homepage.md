@@ -6,7 +6,9 @@ Enabling this rule will result in a warning being generated if `homepage` is mis
 
 ```json
 {
-  "require-homepage": "error"
+  "rules": {
+    "require-homepage": "error" 
+  }
 }
 ```
 
