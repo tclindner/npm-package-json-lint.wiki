@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `bin`
 
 ```json
 {
-  "bin-type": "error"
+  "rules": {
+    "bin-type": "error"
+  }
 }
 ```
 
