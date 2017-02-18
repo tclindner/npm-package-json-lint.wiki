@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `engi
 
 ```json
 {
-  "engines-type": "error"
+  "rules": {
+    "engines-type": "error"
+  }
 }
 ```
 
