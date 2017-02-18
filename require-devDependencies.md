@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `devDependencies` 
 
 ```json
 {
-  "require-devDependencies": "error"
+  "rules": {
+    "require-devDependencies": "error"
+  }
 }
 ```
 
