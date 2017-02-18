@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `private` is missi
 
 ```json
 {
-  "require-private": "error"
+  "rules": {
+    "require-private": "error"
+  }
 }
 ```
 
