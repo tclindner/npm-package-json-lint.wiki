@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `bin` is missing f
 
 ```json
 {
-  "require-bin": "error"
+  "rules": {
+    "require-bin": "error"
+  }
 }
 ```
 
