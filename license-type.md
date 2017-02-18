@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if the value in `lice
 
 ```json
 {
-  "license-type": "error"
+  "rules": {
+    "license-type": "error"
+  }
 }
 ```
 
