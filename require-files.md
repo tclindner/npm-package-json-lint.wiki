@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `files` is missing
 
 ```json
 {
-  "require-files": "error"
+  "rules": {
+    "require-files": "error"
+  }
 }
 ```
 
