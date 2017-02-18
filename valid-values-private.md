@@ -6,9 +6,11 @@ Enabling this rule will result in an error being generated if the value in `priv
 
 ```json
 {
-  "valid-values-private": ["error", [
-    false  
-  ]]
+  "rules": {
+    "valid-values-private": ["error", [
+      false  
+    ]]
+  }
 }
 ```
 
