@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `scripts` is missi
 
 ```json
 {
-  "require-scripts": "error"
+  "rules": {
+    "require-scripts": "error"
+  }
 }
 ```
 
