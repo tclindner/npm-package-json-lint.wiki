@@ -11,7 +11,7 @@ Please see [[migrating-from-v1-to-v2]]
 Please see [[migrating-from-v0-to-v1]]
 
 ## Configuring rules
-npm-package-json-lint rules can either be run as an `error` or a `warning`.
+npm-package-json-lint rules can either be run as an `error`, `warning`, or `off`.
 
 * "warning" - run the rule as a warning
 * "error" - run the rule as an error
