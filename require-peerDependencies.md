@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `peerDependencies`
 
 ```json
 {
-  "require-peerDependencies": "error"
+  "rules": {
+    "require-peerDependencies": "error"
+  }
 }
 ```
 
