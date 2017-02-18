@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "prefer-caret-version-devDependencies": "error"
+  "rules": {
+    "prefer-caret-version-devDependencies": "error"
+  }
 }
 ```
 
