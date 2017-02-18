@@ -1,6 +1,10 @@
 # npm-package-json-lint rules
 
-Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. The easiest way to supply rules is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. If no rules are supplied then the following [defaults](https://github.com/tclindner/npm-package-json-lint/blob/master/src/defaultConfig.js) will be used.
+Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. The easiest way to supply rules is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. Default configuration is no longer provided. Please see the new default config module, [npm-package-json-lint-config-default](https://github.com/tclindner/npm-package-json-lint-config-default) instead.
+
+> Migrating from v1.x.x to 2.x.x?
+
+Please see [[migrating-from-v1-to-v2]]
 
 > Migrating from v0.x.x to 1.x.x?
 
@@ -11,8 +15,55 @@ npm-package-json-lint rules can either be run as an `error` or a `warning`.
 
 * "warning" - run the rule as a warning
 * "error" - run the rule as an error
+* "off" - disables the rule
 
 Ex: `"require-author": "error"`
+
+## .npmpackagejsonlintrc.json file
+
+Please see [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. 
+
+### Shareable config
+v2 adds support for shareable npm-package-json-lint config! If you would like to use your .npmpackagejsonlintrc.json file in multiple projects you can create a npm module that exports your config.
+
+#### How to create shared config
+Create a new npm module that exports the desired npm-package-json-lint configuration. The module name must start with `npm-package-json-lint-config-`. Add the desired configuration to the index.js file. 
+
+```
+'use strict';
+
+const config = {
+  'rules': {
+    'require-name': 'error'
+  }
+};
+
+module.exports = config;
+```
+
+For a complete example, please see [https://github.com/tclindner/npm-package-json-lint-config-default](npm-package-json-lint-config-default)
+
+#### How to publish a shared config module
+Follow these instructions for [publishing to npm](https://docs.npmjs.com/getting-started/publishing-npm-packages).  Please add the following keywords for discoverability, `npm-package-json-lint`, `npm-package-json-lintconfig`, and `npm-package-json-lint-config`. 
+
+Please also add a dependency on npm-package-json-lint using [peerdependencies](https://docs.npmjs.com/files/package.json#peerdependencies). Example
+
+```
+peerDependencies: {
+    "npm-package-json-lint": ">= 2"
+}
+```
+
+#### How to use a shared config module
+Add the following to your `.npmpackagejsonlintrc.json` file.
+
+```
+{
+    "extends": "npm-package-json-lint-config-default"
+}
+```
+
+`npm-package-json-lint-config-default` can be replaced by the name of the shared module you are using.
 
 ## Require node rules
 
