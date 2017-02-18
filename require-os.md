@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `os` is missing fr
 
 ```json
 {
-  "require-os": "error"
+  "rules": {
+    "require-os": "error"
+  }
 }
 ```
 
