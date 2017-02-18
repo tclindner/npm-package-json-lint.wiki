@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `optionalDependenc
 
 ```json
 {
-  "require-optionalDependencies": "error"
+  "rules": {
+    "require-optionalDependencies": "error"
+  }
 }
 ```
 
