@@ -6,10 +6,12 @@ Enabling this rule will result in an error being generated if the value in `lice
 
 ```json
 {
-  "valid-values-license": ["error", [
-    "private",
-    "unlicensed"
-  ]]
+  "rules": {
+    "valid-values-license": ["error", [
+      "private",
+      "unlicensed"
+     ]]
+  }
 }
 ```
 
