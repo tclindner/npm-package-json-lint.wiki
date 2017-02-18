@@ -6,7 +6,9 @@ Enabling this rule will result in an error being generated if `preferGlobal` is 
 
 ```json
 {
-  "require-preferGlobal": "error"
+  "rules": {
+    "require-preferGlobal": "error"
+  }
 }
 ```
 
