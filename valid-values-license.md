@@ -39,6 +39,16 @@ Enabling this rule will result in an error being generated if the value in `lice
 }
 ```
 
+## Shorthand for disabling the rule in .npmpackagejsonlintrc configuration
+
+```json
+{
+  "rules": {
+    "valid-values-license": "off"
+  }
+}
+```
+
 ## History
 
 * Introduced in version 1.4.0
