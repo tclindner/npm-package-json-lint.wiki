@@ -39,6 +39,16 @@ Enabling this rule will result in an error being generated if the value in `auth
 }
 ```
 
+## Shorthand for disabling the rule in .npmpackagejsonlintrc configuration
+
+```json
+{
+  "rules": {
+    "valid-values-author": "off"
+  }
+}
+```
+
 ## History
 
 * Renamed from author-valid-values to valid-values-author in version 1.0.0
