@@ -63,6 +63,16 @@ N/A
 }
 ```
 
+## Shorthand for disabling the rule in .npmpackagejsonlintrc configuration
+
+```json
+{
+  "rules": {
+    "valid-values-private": "off"
+  }
+}
+```
+
 ## History
 
 * Renamed from private-valid-values to valid-values-private in version 1.0.0
