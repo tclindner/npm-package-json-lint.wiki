@@ -36,6 +36,16 @@ Enabling this rule will result in an error being generated if one of the depende
 }
 ```
 
+## Shorthand for disabling the rule in .npmpackagejsonlintrc configuration
+
+```json
+{
+  "rules": {
+    "no-restricted-dependencies": "off"
+  }
+}
+```
+
 ## History
 
 * Renamed from dependencies-invalid-dependencies to no-restricted-dependencies in version 1.0.0
