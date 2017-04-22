@@ -145,13 +145,20 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
   * [[prefer-no-version-zero-dependencies]]
   * [[prefer-caret-version-dependencies]]
   * [[prefer-tilde-version-dependencies]]
+  * [[prefer-alphabetical-dependencies]]
 * devDependencies
   * [[no-restricted-devDependencies]]
   * [[no-restricted-pre-release-devDependencies]]
   * [[prefer-no-version-zero-devDependencies]]
   * [[prefer-caret-version-devDependencies]]
   * [[prefer-tilde-version-devDependencies]]
-
+  * [[prefer-alphabetical-devDependencies]]
+* bundledDependencies
+  * [[prefer-alphabetical-bundledDependencies]]
+* optionalDependencies
+  * [[prefer-alphabetical-optionalDependencies]]
+* peerDependencies
+  * [[prefer-alphabetical-peerDependencies]]
 
 ## Format rules
 
