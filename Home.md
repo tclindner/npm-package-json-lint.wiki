@@ -103,6 +103,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 > Generates an error if node's value doesn't have the correct data type
 
 * [[bin-type]]
+* [[bundledDependencies-type]]
 * [[config-type]]
 * [[cpu-type]]
 * [[dependencies-type]]
