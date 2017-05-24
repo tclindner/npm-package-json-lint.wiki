@@ -36,6 +36,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ## Related
 
+* [[prefer-absolute-version-devDependencies]]
 * [[prefer-caret-version-devDependencies]]
 
 ## History
