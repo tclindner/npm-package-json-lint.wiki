@@ -24,7 +24,47 @@ Enabling this rule will result in an error being generated if one of the depende
 }
 ```
 
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "^0.3.0"
+  }
+}
+```
+
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "0.3.*"
+  }
+}
+```
+
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": ">0.3.0"
+  }
+}
+```
+
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "<0.3.0"
+  }
+}
+```
+
 ### *Correct* example(s)
+
+```json
+{
+  "dependencies": {
+    "gulp-npm-package-json-lint": "0.3.0"
+  }
+}
+```
 
 ```json
 {
@@ -41,4 +81,5 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ## History
 
+* Enhanced in version 2.5.0. No longer requires the version to be prefixed with an equals sign, =
 * Introduced in version 2.4.0
