@@ -1,4 +1,4 @@
-# prefer-absolute-version-dependencies
+# prefer-absolute-version-devDependencies
 
 Enabling this rule will result in an error being generated if one of the dependencies in `devDependencies` is does not use an absolute version range.
 
