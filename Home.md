@@ -171,6 +171,13 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[version-format]]
 
 
+## Package.json property rules
+
+> Generates an error if the package.json properties fail to meet the desired requirements 
+
+* [[prefer-property-order]]
+
+
 ## Deprecated node rules
 
 > Generates an error if the node is present
