@@ -18,6 +18,66 @@ Enabling this rule will result in an error being generated if the package.json p
 }
 ```
 
+If an empty array is provided (see example below) then the following list will be used as the default sort order.
+
+```json
+{
+  "rules": {
+    "prefer-property-order": ["error", []]
+  }
+}
+```
+
+```js
+[
+    'name',
+    'version',
+    'description',
+    'keywords',
+    'homepage',
+    'bugs',
+    'license',
+    'author',
+    'contributors',
+    'files',
+    'main',
+    'module',
+    'jsnext:main',
+    'types',
+    'typings',
+    'style',
+    'example',
+    'examplestyle',
+    'assets',
+    'bin',
+    'man',
+    'directories',
+    'repository',
+    'scripts',
+    'config',
+    'pre-commit',
+    'browser',
+    'browserify',
+    'babel',
+    'eslintConfig',
+    'stylelint',
+    'npmPackageJsonLintConfig',
+    'dependencies',
+    'devDependencies',
+    'peerDependencies',
+    'bundledDependencies',
+    'bundleDependencies',
+    'optionalDependencies',
+    'engines',
+    'engineStrict',
+    'os',
+    'cpu',
+    'preferGlobal',
+    'private',
+    'publishConfig',
+]
+```
+
 ## Rule Details
 
 ### *Incorrect* example(s)
@@ -49,5 +109,5 @@ Enabling this rule will result in an error being generated if the package.json p
 
 ## History
 
-* Updated in 2.8.1 to handle properties that aren't in the package.json file. Please see [#50](https://github.com/tclindner/npm-package-json-lint/issues/50)
+* Updated in 2.8.1 to handle properties that aren't in the package.json file. Please see [#50](https://github.com/tclindner/npm-package-json-lint/issues/50). A default list was also added if an empty array is provided.
 * Introduced in version 2.8.0
