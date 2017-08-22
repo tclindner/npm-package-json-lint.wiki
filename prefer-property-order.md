@@ -49,5 +49,5 @@ Enabling this rule will result in an error being generated if the package.json p
 
 ## History
 
-* Updated in 2.8.1 to handle 
+* Updated in 2.8.1 to handle properties that aren't in the package.json file. Please see [#50](https://github.com/tclindner/npm-package-json-lint/issues/50)
 * Introduced in version 2.8.0
