@@ -2,6 +2,8 @@
 
 Enabling this rule will result in an error being generated if the package.json properties are not in the specified order.
 
+> Note: Not all properties in the preferred property order array need to be present in the package.json file. Please see the second example in the "correct examples" below as a reference. `description` is in the preferred list, but isn't included in the package.json file. 
+
 ## Example .npmpackagejsonlintrc configuration
 
 ```json
@@ -28,13 +30,6 @@ Enabling this rule will result in an error being generated if the package.json p
 }
 ```
 
-```json
-{
-  "name": "npm-package-json-lint",
-  "version": "1.0.0"
-}
-```
-
 ### *Correct* example(s)
 
 ```json
@@ -45,6 +40,14 @@ Enabling this rule will result in an error being generated if the package.json p
 }
 ```
 
+```json
+{
+  "name": "npm-package-json-lint",
+  "version": "1.0.0"
+}
+```
+
 ## History
 
+* Updated in 2.8.1 to handle 
 * Introduced in version 2.8.0
