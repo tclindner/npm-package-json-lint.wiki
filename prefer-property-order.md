@@ -109,5 +109,6 @@ If an empty array is provided (see example below) then the following list will b
 
 ## History
 
+* Updated in 2.10.0 to address issues [#57](https://github.com/tclindner/npm-package-json-lint/issues/57) and [#58](https://github.com/tclindner/npm-package-json-lint/issues/58). This change gives better recommendations for what change is required by the user to resolve the lint issue. It also no longer throws an error when a property exists in the package.json file that doesn't exist in the preferred property order array.
 * Updated in 2.8.1 to handle properties that aren't in the package.json file. Please see [#50](https://github.com/tclindner/npm-package-json-lint/issues/50). A default list was also added if an empty array is provided.
 * Introduced in version 2.8.0
