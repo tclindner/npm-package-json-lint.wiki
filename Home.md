@@ -87,6 +87,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[require-license]]
 * [[require-main]]
 * [[require-man]]
+* [[require-module]]
 * [[require-name]]
 * [[require-optionalDependencies]]
 * [[require-os]]
