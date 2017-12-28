@@ -25,6 +25,14 @@ Enabling this rule will result in an error being generated if the value in `auth
 }
 ```
 
+```json
+{
+  "author": {
+    "name": "Lindner"
+  }
+}
+```
+
 ### *Correct* example(s)
 
 ```json
@@ -35,7 +43,23 @@ Enabling this rule will result in an error being generated if the value in `auth
 
 ```json
 {
+  "author": {
+    "name": "Thomas"
+  }
+}
+```
+
+```json
+{
   "author": "Thomas Lindner"
+}
+```
+
+```json
+{
+  "author": {
+    "name": "Thomas Lindner"
+  }
 }
 ```
 
