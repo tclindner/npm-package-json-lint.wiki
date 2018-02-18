@@ -46,4 +46,5 @@ Enabling this rule will result in an error being generated if the value in `bund
 
 ## History
 
+* Fixed a bug in version 2.12.2. Updated type to check for an array instead of an object.
 * Introduced in version 1.0.0
