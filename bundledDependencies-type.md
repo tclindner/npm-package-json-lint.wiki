@@ -24,7 +24,9 @@ Enabling this rule will result in an error being generated if the value in `bund
 
 ```json
 {
-  "bundledDependencies": ["npm-package-json-lint"]
+  "bundledDependencies": {
+    "npm-package-json-lint": "^0.3.0"
+  }
 }
 ```
 
@@ -38,9 +40,7 @@ Enabling this rule will result in an error being generated if the value in `bund
 
 ```json
 {
-  "bundledDependencies": {
-    "npm-package-json-lint": "^0.3.0"
-  }
+  "bundledDependencies": ["npm-package-json-lint"]
 }
 ```
 
