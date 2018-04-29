@@ -2,6 +2,10 @@
 
 Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. As of v2.7.0, there are multiple ways to supply [[configuration]]. One of the easiest way is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. The default configuration supplied in v1 is no longer provided in v2. Please see the new default config module, [npm-package-json-lint-config-default](https://github.com/tclindner/npm-package-json-lint-config-default) instead.
 
+> Migrating from v2.x.x to 3.x.x?
+
+Please see [[migrating-from-v2-to-v3]]
+
 > Migrating from v1.x.x to 2.x.x?
 
 Please see [[migrating-from-v1-to-v2]]
@@ -24,7 +28,7 @@ Ex: `"require-author": "error"`
 Please see [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. 
 
 ### Shareable config
-v2 adds support for shareable npm-package-json-lint config! If you would like to use your .npmpackagejsonlintrc.json file in multiple projects you can create a npm module that exports your config.
+v2 added support for shareable npm-package-json-lint config! If you would like to use your .npmpackagejsonlintrc.json file in multiple projects you can create a npm module that exports your config.
 
 #### How to create shared config
 Create a new npm module that exports the desired npm-package-json-lint configuration. The module name must start with `npm-package-json-lint-config-`. Add the desired configuration to the index.js file. 
