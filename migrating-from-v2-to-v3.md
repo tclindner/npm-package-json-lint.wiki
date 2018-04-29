@@ -1,6 +1,6 @@
 v3.0.0 Migration Guide
 
-**WORK IN PROGRESS 🤓 **
+**WORK IN PROGRESS** 🤓
 
 > FYI: v3 drops support for Node 4 and 5. If you need support for versions of Node that have reached EOL, please use v2.
 
