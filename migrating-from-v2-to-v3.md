@@ -1,6 +1,6 @@
 v3.0.0 Migration Guide
 
-> FYI: v3 drops support for Node 4 and 5. If you need support for versions Node that have reached EOL, please use v2.
+> FYI: v3 drops support for Node 4 and 5. If you need support for versions of Node that have reached EOL, please use v2.
 
 npm-package-json-lint's cli has been renamed from `pjl-cli` to `npmPkgJsonLint`. The cli interface has also changed. Multiple patterns can now specified. Please use the following examples to help get started.
 
