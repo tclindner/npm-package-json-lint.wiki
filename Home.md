@@ -1,6 +1,6 @@
 # npm-package-json-lint rules
 
-Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. As of v2.7.0, there are multiple ways to supply [[configuration]]. One of the easiest way is via a [[.npmpackagejsonlintrc|npm-package-json-lint-rc]] file. The default configuration supplied in v1 is no longer provided in v2. Please see the new default config module, [npm-package-json-lint-config-default](https://github.com/tclindner/npm-package-json-lint-config-default) instead.
+Rules allow npm-package-json-lint to be fully customizable. npm-package-json-lint will only run the rules supplied. As of v2.7.0, there are multiple ways to supply [[configuration]]. One of the easiest way is via a [[.npmpackagejsonlintrc.json|npm-package-json-lint-rc]] file. The default configuration supplied in v1 is no longer provided in v2. Please see the new default config module, [npm-package-json-lint-config-default](https://github.com/tclindner/npm-package-json-lint-config-default) instead.
 
 > Migrating from v2.x.x to 3.x.x?
 
