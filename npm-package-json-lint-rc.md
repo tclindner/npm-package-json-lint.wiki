@@ -1,4 +1,4 @@
-# Example .npmpackagejsonlintrc file
+# Example .npmpackagejsonlintrc.json file
 
 > Note: this is valid for v2.x.x+. Please see [[migrating-from-v1-to-v2]]
 
