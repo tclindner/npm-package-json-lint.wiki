@@ -140,6 +140,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[valid-values-author]]
 * [[valid-values-private]]
 * [[valid-values-license]]
+* [[valid-values-publishConfig]]
 
 ## Dependency rules
 
