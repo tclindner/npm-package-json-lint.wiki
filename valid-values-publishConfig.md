@@ -48,7 +48,7 @@ Enabling this rule will result in an error being generated if the value in `publ
 ```json
 {
   "rules": {
-    "valid-values-author": "off"
+    "valid-values-publishConfig": "off"
   }
 }
 ```
