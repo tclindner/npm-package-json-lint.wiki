@@ -34,6 +34,24 @@ Enabling this rule will result in an error being generated if the value in `scri
 }
 ```
 
+```json
+{
+  "scripts": {
+    "myscript": false
+  }
+}
+```
+
+```json
+{
+  "scripts": {
+    "myscript": {
+      "start": "node index.js"
+    }
+  }
+}
+```
+
 ### *Correct* example(s)
 
 ```json
@@ -46,4 +64,5 @@ Enabling this rule will result in an error being generated if the value in `scri
 
 ## History
 
+* Enhanced to validate that individual scripts are strings in version 3.0.0
 * Introduced in version 0.1.0
