@@ -1,6 +1,6 @@
 # scripts-type
 
-Enabling this rule will result in an error being generated if the value in `scripts` is not an object.
+Enabling this rule will result in an error being generated if the value in `scripts` is not an object or any of the individual scripts aren't strings.
 
 ## Example .npmpackagejsonlintrc configuration
 
