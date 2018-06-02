@@ -20,7 +20,7 @@ Enabling this rule will result in an error being generated if the value in `engi
 
 ```json
 {
-  "engines": "public"
+  "engines": "^6.0.0"
 }
 ```
 
