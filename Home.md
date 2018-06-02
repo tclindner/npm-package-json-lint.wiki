@@ -138,8 +138,9 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 > Generates an error if node's value doesn't match one of the values in the supplied array
 
 * [[valid-values-author]]
-* [[valid-values-private]]
+* [[valid-values-engines]]
 * [[valid-values-license]]
+* [[valid-values-private]]
 * [[valid-values-publishConfig]]
 
 ## Dependency rules
