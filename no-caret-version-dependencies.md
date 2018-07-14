@@ -1,13 +1,13 @@
-# no-absolute-version-dependencies
+# no-caret-version-dependencies
 
-Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` uses absolute versions.
+Enabling this rule will result in an error being generated if one of the dependencies in `dependencies` uses caret versions.
 
 ## Example .npmpackagejsonlintrc configuration
 
 ```json
 {
   "rules": {
-    "no-absolute-version-dependencies": "error"
+    "no-caret-version-dependencies": "error"
   }
 }
 ```
@@ -19,28 +19,12 @@ Enabling this rule will result in an error being generated if one of the depende
 ```json
 {
   "dependencies": {
-    "grunt-npm-package-json-lint": "0.3.0"
-  }
-}
-```
-
-```json
-{
-  "dependencies": {
-    "grunt-npm-package-json-lint": "=0.3.0"
+    "gulp-npm-package-json-lint": "^0.3.0"
   }
 }
 ```
 
 ### *Correct* example(s)
-
-```json
-{
-  "dependencies": {
-    "gulp-npm-package-json-lint": "^0.3.0"
-  }
-}
-```
 
 ```json
 {
@@ -74,12 +58,28 @@ Enabling this rule will result in an error being generated if one of the depende
 }
 ```
 
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "0.3.0"
+  }
+}
+```
+
+```json
+{
+  "dependencies": {
+    "grunt-npm-package-json-lint": "=0.3.0"
+  }
+}
+```
+
 ## Shorthand for disabling the rule in .npmpackagejsonlintrc configuration
 
 ```json
 {
   "rules": {
-    "no-absolute-version-dependencies": "off"
+    "no-caret-version-dependencies": "off"
   }
 }
 ```
