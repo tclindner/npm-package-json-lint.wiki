@@ -60,7 +60,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "dependencies": {
+  "devDependencies": {
     "grunt-npm-package-json-lint": "0.3.0"
   }
 }
@@ -68,7 +68,7 @@ Enabling this rule will result in an error being generated if one of the depende
 
 ```json
 {
-  "dependencies": {
+  "devDependencies": {
     "grunt-npm-package-json-lint": "=0.3.0"
   }
 }
