@@ -148,16 +148,22 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 > Generates an error if dependencies fail to meet the rules requirements
 
 * dependencies
+  * [[no-absolute-version-dependencies]]
+  * [[no-caret-version-dependencies]]
   * [[no-restricted-dependencies]]
   * [[no-restricted-pre-release-dependencies]]
+  * [[no-tilde-version-dependencies]]
   * [[prefer-no-version-zero-dependencies]]
   * [[prefer-absolute-version-dependencies]]
   * [[prefer-caret-version-dependencies]]
   * [[prefer-tilde-version-dependencies]]
   * [[prefer-alphabetical-dependencies]]
 * devDependencies
+  * [[no-absolute-version-devDependencies]]
+  * [[no-caret-version-devDependencies]]
   * [[no-restricted-devDependencies]]
   * [[no-restricted-pre-release-devDependencies]]
+  * [[no-tilde-version-devDependencies]]
   * [[prefer-no-version-zero-devDependencies]]
   * [[prefer-absolute-version-devDependencies]]
   * [[prefer-caret-version-devDependencies]]
