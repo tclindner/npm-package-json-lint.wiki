@@ -132,7 +132,7 @@ Enabling this rule will result in an error being generated if `description` does
 
 ```json
 {
-  "description": "I'm a valid description"
+  "description": "i'm a valid description."
 }
 ```
 
