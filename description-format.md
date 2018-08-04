@@ -54,6 +54,17 @@ Enabling this rule will result in an error being generated if `description` does
 }
 ```
 
+```json
+{
+  "rules": {
+    "description-format": ["error", {
+      "requireCapitalFirstLetter": true,
+      "requireEndingPeriod": false
+    }]
+  }
+}
+```
+
 ## Rule Details
 
 ### *Incorrect* example(s)
@@ -84,6 +95,17 @@ Enabling this rule will result in an error being generated if `description` does
 {
   "rules": {
     "description-format": ["error", {
+      "requireEndingPeriod": true
+    }]
+  }
+}
+```
+
+```json
+{
+  "rules": {
+    "description-format": ["error", {
+      "requireCapitalFirstLetter": false,
       "requireEndingPeriod": true
     }]
   }
