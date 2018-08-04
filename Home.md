@@ -180,6 +180,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 
 > Generates an error if node's value fails to meet the format requirements
 
+* [[description-format]]
 * [[name-format]]
 * [[version-format]]
 
