@@ -11,8 +11,8 @@ Enabling this rule will result in an error being generated if `description` does
 {
   "rules": {
     "description-format": ["error", {
-      requireCapitalFirstLetter: true,
-      requireEndingPeriod: true
+      "requireCapitalFirstLetter": true,
+      "requireEndingPeriod": true
     }]
   }
 }
@@ -48,7 +48,7 @@ Enabling this rule will result in an error being generated if `description` does
 {
   "rules": {
     "description-format": ["error", {
-      requireCapitalFirstLetter: true
+      "requireCapitalFirstLetter": true
     }]
   }
 }
@@ -84,7 +84,7 @@ Enabling this rule will result in an error being generated if `description` does
 {
   "rules": {
     "description-format": ["error", {
-      requireEndingPeriod: true
+      "requireEndingPeriod": true
     }]
   }
 }
