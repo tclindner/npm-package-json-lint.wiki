@@ -140,6 +140,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[valid-values-author]]
 * [[valid-values-engines]]
 * [[valid-values-license]]
+* [[valid-values-name-scope]]
 * [[valid-values-private]]
 * [[valid-values-publishConfig]]
 
