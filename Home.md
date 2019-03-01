@@ -100,6 +100,7 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[require-private]]
 * [[require-publishConfig]]
 * [[require-repository]]
+* [[require-repository-directory]]
 * [[require-scripts]]
 * [[require-version]]
 
