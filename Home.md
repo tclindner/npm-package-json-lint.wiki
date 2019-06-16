@@ -102,6 +102,8 @@ Add the following to your `.npmpackagejsonlintrc.json` file.
 * [[require-repository]]
 * [[require-repository-directory]]
 * [[require-scripts]]
+* [[require-types]]
+* [[require-typings]]
 * [[require-version]]
 
 ## Type rules
