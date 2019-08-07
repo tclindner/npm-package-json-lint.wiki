@@ -1,1 +1,1 @@
-The wiki has moved to [https://npmpackagejsonlint.org](https://npmpackagejsonlint.org)! Here is a [direct link](https://npmpackagejsonlint.org/docs/en/rules/type/preferGlobal-type) to this content.
+The wiki has moved to [https://npmpackagejsonlint.org](https://npmpackagejsonlint.org)! Here is a [direct link](https://npmpackagejsonlint.org/docs/en/rules/type/preferglobal-type) to this content.
